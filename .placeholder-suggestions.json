@@ -1,0 +1,17 @@
+{
+  "FilialstammdatenDialog.tsx": {
+    "filialname": "z. B. Filiale Mitte",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "postleitzahl": "z. B. 10115",
+    "ort": "z. B. Berlin",
+    "eroeffnungsdatum": "Wann wurde die Filiale eröffnet?",
+    "monatlicher_umsatz": "z. B. 45000,00",
+    "ansprechpartner_vorname": "z. B. Hans",
+    "ansprechpartner_nachname": "z. B. Mueller",
+    "ansprechpartner_email": "z. B. hans.mueller@example.de",
+    "ansprechpartner_telefon": "z. B. +49 30 123456",
+    "status": "z. B. In Betrieb, In Umbau",
+    "filialtyp": "z. B. Flagship, Standard, Express"
+  }
+}

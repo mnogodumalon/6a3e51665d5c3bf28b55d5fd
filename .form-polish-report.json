@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Filialstammdaten": {
+      "placeholders_set": 13,
+      "defaults_keys": ["eroeffnungsdatum", "status"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Berechnungspotential. Kein applookup-Produkt, keine Mengen-Preis-Paare, keine verketteten Felder. Numerisches Feld (monatlicher_umsatz) ist reine Anzeige, nicht berechenbar. Eröffnungsdatum ermöglicht keine Altersberechnung ohne Bezugsdatum."
+    }
+  }
+}

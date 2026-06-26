@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "filialstammdaten",
+      "app_id": "6a3e515aff2a93b73cedddea",
+      "path": "/rest/apps/6a3e515aff2a93b73cedddea/records",
+      "allowed_fields": [
+        "filialname",
+        "strasse",
+        "hausnummer",
+        "postleitzahl",
+        "ort",
+        "standort",
+        "status",
+        "filialtyp",
+        "eroeffnungsdatum",
+        "monatlicher_umsatz",
+        "ansprechpartner_vorname",
+        "ansprechpartner_nachname",
+        "ansprechpartner_telefon",
+        "ansprechpartner_email"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Filialstammdaten — Formular"
+    }
+  ]
+}
